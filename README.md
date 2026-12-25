@@ -29,8 +29,6 @@ ChristmasTree/
         └── ChristmasColor+Color.swift  # Mapeia ChristmasColor para Color do SwiftUI
 ```
 
-Também há alvos de testes: `ChristmasTreeTests` e `ChristmasTreeUITests`.
-
 ## Requisitos
 
 - Xcode 27.3
