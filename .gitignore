@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode: configurações pessoais
+xcuserdata/
+*.xcuserstate
+
+# Arquivos de compilação
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+
+# Chaves e segredos
+.env
+Secrets.xcconfig
